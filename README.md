@@ -1,8 +1,8 @@
 <p align="center"><a href="https://johnytm2004.github.io/so-sach/"><img src="https://johnytm2004.github.io/so-sach/anh/bia.png" alt="Sổ Sách, phần mềm kế toán miễn phí cho doanh nghiệp vừa và nhỏ" width="880"></a></p>
 
-<p align="center"><a href="https://github.com/johnytm2004/SoSach-Update/releases/download/v0.1.1/SoSach_v0.1.1.zip"><img src="https://johnytm2004.github.io/so-sach/anh/nut.png" alt="Tải về cho Windows" width="300"></a></p>
+<p align="center"><a href="https://github.com/johnytm2004/SoSach-Update/releases/download/v0.1.2/SoSach_v0.1.2.zip"><img src="https://johnytm2004.github.io/so-sach/anh/nut.png" alt="Tải về cho Windows" width="300"></a></p>
 
-<p align="center">Phiên bản 0.1.1, tệp zip khoảng 12 MB, Windows 10 và 11<br>
+<p align="center">Phiên bản 0.1.2, tệp zip khoảng 12 MB, Windows 10 và 11<br>
 <a href="https://johnytm2004.github.io/so-sach/">Trang giới thiệu</a> · <a href="https://johnytm2004.github.io/so-sach/#chuc-nang">Toàn bộ chức năng</a> · <a href="https://github.com/johnytm2004/SoSach-Update/releases">Các phiên bản</a></p>
 
 ## Làm được gì
