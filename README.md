@@ -1,11 +1,11 @@
 <p align="center"><a href="https://johnytm2004.github.io/so-sach/"><img src="https://johnytm2004.github.io/so-sach/anh/bia.png" alt="Sổ Kế Toán, phần mềm kế toán miễn phí cho doanh nghiệp vừa và nhỏ" width="880"></a></p>
 
-<p align="center"><a href="https://github.com/johnytm2004/SoSach-Update/releases/download/v0.1.5/SoSach_v0.1.5.zip"><img src="https://johnytm2004.github.io/so-sach/anh/nut.png" alt="Tải về cho Windows" width="300"></a></p>
+<p align="center"><a href="https://github.com/johnytm2004/SoSach-Update/releases/download/v0.1.6/SoSach_v0.1.6.zip"><img src="https://johnytm2004.github.io/so-sach/anh/nut.png" alt="Tải về cho Windows" width="300"></a></p>
 
-<p align="center">Phiên bản 0.1.5, tệp zip khoảng 14 MB, Windows 10 và 11<br>
+<p align="center">Phiên bản 0.1.6, tệp zip khoảng 14 MB, Windows 10 và 11<br>
 <a href="https://johnytm2004.github.io/so-sach/">Trang giới thiệu</a> · <a href="https://johnytm2004.github.io/so-sach/#chuc-nang">Toàn bộ chức năng</a> · <a href="https://github.com/johnytm2004/SoSach-Update/releases">Các phiên bản</a></p>
 
-Không rành kế toán vẫn dùng được: việc gọi bằng lời thường, phiếu chỉ hiện ô cần điền, phần mềm tự ghi tài khoản. Kế toán bấm một nút là có đủ mọi ô.
+Không rành kế toán vẫn dùng được: chế độ Đơn giản chỉ có 6 việc hằng ngày, phiếu vài ô, phần mềm tự ghi tài khoản và dắt từng bước đến cuối năm. Kế toán bấm sang Chuyên nghiệp là có đủ mọi ô.
 
 ## Làm được gì
 
