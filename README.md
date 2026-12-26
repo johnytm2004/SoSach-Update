@@ -1,9 +1,9 @@
-<p align="center"><a href="https://johnytm2004.github.io/so-sach/"><img src="https://johnytm2004.github.io/so-sach/anh/bia.png" alt="Sổ Sách, phần mềm kế toán miễn phí cho doanh nghiệp vừa và nhỏ" width="880"></a></p>
+<p align="center"><a href="https://vsoft.id.vn/so-ke-toan/"><img src="https://johnytm2004.github.io/so-sach/anh/bia.png" alt="Sổ Sách, phần mềm kế toán miễn phí cho doanh nghiệp vừa và nhỏ" width="880"></a></p>
 
 <p align="center"><a href="https://github.com/johnytm2004/SoSach-Update/releases/download/v0.1.4/SoSach_v0.1.4.zip"><img src="https://johnytm2004.github.io/so-sach/anh/nut.png" alt="Tải về cho Windows" width="300"></a></p>
 
 <p align="center">Phiên bản 0.1.4, tệp zip khoảng 14 MB, Windows 10 và 11<br>
-<a href="https://johnytm2004.github.io/so-sach/">Trang giới thiệu</a> · <a href="https://johnytm2004.github.io/so-sach/#chuc-nang">Toàn bộ chức năng</a> · <a href="https://github.com/johnytm2004/SoSach-Update/releases">Các phiên bản</a></p>
+<a href="https://vsoft.id.vn/so-ke-toan/">Trang giới thiệu</a> · <a href="https://vsoft.id.vn/so-ke-toan/#chuc-nang">Toàn bộ chức năng</a> · <a href="https://github.com/johnytm2004/SoSach-Update/releases">Các phiên bản</a></p>
 
 ## Làm được gì
 
@@ -36,6 +36,12 @@ Có bản mới, bấm **Cập nhật ngay** trong phần mềm. Phần mềm t�
 ## Chưa làm
 
 Phát hành hoá đơn điện tử, ký số và nộp tờ khai qua mạng. Tệp XML chưa được thử nạp trên HTKK thật, hãy đối chiếu từng chỉ tiêu trước khi nộp.
+
+## Đọc thêm
+
+- [Phần mềm kế toán miễn phí: 7 điều cần kiểm tra trước khi dùng](https://vsoft.id.vn/bai-viet/phan-mem-ke-toan-mien-phi/)
+- [Chuyển phần mềm kế toán bằng Excel: 8 bước không mất số liệu](https://vsoft.id.vn/bai-viet/chuyen-phan-mem-ke-toan/)
+- [Các phần mềm khác của VSoft](https://vsoft.id.vn/)
 
 ## Liên hệ
 
